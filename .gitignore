@@ -1,0 +1,27 @@
+# База данных
+messenger.db
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Виртуальное окружение
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Системное
+.DS_Store
+Thumbs.db
+.deps_installed
+
+# Логи
+*.log
